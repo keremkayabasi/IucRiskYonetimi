@@ -1,0 +1,12 @@
+﻿Talep_No;Tarih;Tedarikci_Personeli;Amac;Onaylayan;Acilis;Kapanis;Talep_Suresi;MFA
+UET-001;18.11.2026;T-01;Tahakkuk modülü hata giderme;E. Aksoy;09:30;12:10;4 sa;Evet
+UET-002;20.11.2026;T-02;Sürüm kurulumu (test ortamı);E. Aksoy;14:00;17:45;4 sa;Evet
+UET-003;24.11.2026;T-01;Rapor düzeltme;E. Aksoy;10:00;11:05;2 sa;Evet
+UET-004;26.11.2026;T-02;Sürüm kurulumu (üretim, değişiklik kaydı DK-114);E. Aksoy;19:00;23:40;6 sa;Evet
+UET-005;28.11.2026;T-01;Veri tabanı performans incelemesi;E. Aksoy;09:00;11:30;4 sa;Evet
+UET-006;02.12.2026;T-01;e-Devlet entegrasyon hatası;E. Aksoy (telefon onayı, acil);21:15;22:00;2 sa;Evet
+UET-007;04.12.2026;T-02;İmar modülü güncelleme (test);E. Aksoy;13:00;16:20;4 sa;Evet
+UET-008;07.12.2026;T-01;Kullanıcı yetki sorunu;E. Aksoy;10:15;10:50;1 sa;Evet
+UET-009;09.12.2026;T-02;İmar modülü güncelleme (üretim, DK-118);E. Aksoy;19:00;21:30;4 sa;Evet
+UET-010;11.12.2026;T-01;Ay sonu kapanış desteği;E. Aksoy;09:00;14:40;8 sa;Evet
+UET-011;14.12.2026;T-01;Hata giderme;E. Aksoy;15:00;16:10;2 sa;Evet

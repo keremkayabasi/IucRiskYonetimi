@@ -1,0 +1,6 @@
+﻿Rol;Modul;Yetki;Izinli_Birim;Onaylayan;Not
+Sosyal Yardım - İnceleyici;Sosyal yardım;Okuma;Sosyal Yardım İşleri;Sosyal Yardım İşleri Müdürü;Özel nitelikli veri
+Sosyal Yardım - Karar;Sosyal yardım;Okuma, onay;Sosyal Yardım İşleri (2 kişi);Sosyal Yardım İşleri Müdürü;Görev ayrılığı: başvuru giren karar veremez
+KPS - Sorgu;KPS;Kimlik ve adres sorgusu;Mali Hizmetler, Yazı İşleri (nikâh), Sosyal Yardım;Bilgi İşlem Müdürü;Taahhütname zorunlu
+Gelir - Vezne;Gelir;Tahsilat girişi;Mali Hizmetler, semt noktaları;Mali Hizmetler Müdürü;İptal yetkisi yok
+Gelir - Düzeltme;Gelir;Tahsilat iptal/düzeltme (iki onaylı);Mali Hizmetler (2 kişi);Mali Hizmetler Müdürü;RSK-014
