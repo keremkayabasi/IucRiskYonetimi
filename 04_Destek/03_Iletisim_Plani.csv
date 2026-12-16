@@ -1,0 +1,9 @@
+﻿Iletisim_ID;Konu;Icerik;Hedef_Kitle;Zaman_Siklik;Kanal;Sorumlu;Onay;Kayit_Kanit
+ILT-001;Bilgi güvenliği politikası;"Politika metni ve kabul edilebilir kullanım kuralları; okundu onayı";Tüm çalışanlar;Yayında (15.10.2026), işe girişte ve yıllık;EBYS duyurusu ve işe giriş dosyası;BGYS Yöneticisi;Komite Başkanı;KAN-025 (okundu oranı %92, 30.10.2026)
+ILT-002;Olay bildirim kanalları;Dahili 4444, bilgiguvenligi@ adresi, Bildir düğmesi;Tüm çalışanlar;15.10.2026 ve çeyreklik hatırlatma;EBYS duyurusu, ekran koruyucu, afiş;BGYS Yöneticisi;Bilgi İşlem Müdürü;KAN-011
+ILT-003;BGYS performansı;KPI'lar, risk durumu, kontrol testleri, DUF durumu;Bilgi Güvenliği Komitesi;Çeyreklik;Komite toplantısı ve rapor;BGYS Yöneticisi;Komite Başkanı;Komite tutanağı (KAN-026)
+ILT-004;Tedarikçi uzaktan erişim modeli değişikliği;Talep üzerine erişim, MFA, iletişim kişileri;BİM, ilgili birim müdürleri, TED-001;01.11.2026 (bir kez);EBYS yazısı;Bilgi İşlem Müdürü;Komite Başkanı;DGS-PLN-001
+ILT-005;Kişisel veri ihlali bildirimi;İhlalin niteliği, etkilenen kişiler, alınan önlemler;KVKK Kurulu ve etkilenen kişiler;İhlalde, 72 saat içinde;KVKK ihlal bildirim formu, ilgili kişilere SMS/mektup;KVKK İrtibat Kişisi;Komite Başkanı;OLY-001 kaydı
+ILT-006;Siber olay bildirimi;Olay özeti ve teknik göstergeler;Siber Güvenlik Başkanlığı / USOM;Olay anında;Kurumsal SOME kanalı;BGYS Yöneticisi (SOME sorumlusu);Komite Başkanı;Olay kaydı
+ILT-007;Vatandaşa bilgi güvenliği taahhüdü;Belediyenin kişisel verileri nasıl koruduğuna dair kısa metin;Vatandaşlar;Yayında ve yıllık güncelleme;Kurumsal web sitesi;KVKK İrtibat Kişisi;Belediye Başkanı;Web sayfası (referans)
+ILT-008;Planlı kesinti ve bakım duyurusu;e-Belediye portalı bakım pencereleri;Vatandaşlar ve birimler;Bakımdan en az 2 gün önce;Portal duyuru bandı, EBYS;Bilgi İşlem Müdürü;Bilgi İşlem Müdürü;Duyuru kayıtları (YGG-006)

@@ -1,0 +1,6 @@
+﻿Dokuman_ID;Dokuman_Turu;Ad;Yonetim_Sistemi;Ust_Dokuman;ISO_Maddesi;Sahip;Onaylayan;Surum;Durum;Gozden_Gecirme_Sikligi;Dosya_Yolu;Ilgili_Kayit
+YVB-POL-002;Politika;Erişim kontrolü politikası;BGYS;YVB-POL-001;"5.2; A.5.15-A.5.18, A.8.2, A.8.3, A.8.5";Bilgi İşlem Müdürü;Komite Başkanı;1.1;Yayında;Yıllık;10_Politika_Prosedur_Is_Akislari/01_Erisim_Kontrolu_Politikasi.md;KAN-001…KAN-006, DUF-002
+YVB-PRC-002;Prosedür;Yedekleme ve geri yükleme prosedürü;BGYS;YVB-POL-001;A.8.13, A.8.22, A.5.30;Sistem ve Ağ Yöneticisi;Bilgi İşlem Müdürü;1.1;Yayında;Yıllık;10_Politika_Prosedur_Is_Akislari/02_Yedekleme_ve_Geri_Yukleme_Proseduru.md;KAN-021, KAN-022, KPI-02
+YVB-WFL-001;İş akışı;Hizmet ve sistem sonlandırma iş akışı;BGYS;YVB-PLN-003;"8.1; A.5.9, A.8.8, A.8.20, A.7.14";Sistem ve Ağ Yöneticisi;Bilgi İşlem Müdürü;1.0;Yayında;Değişiklikte;10_Politika_Prosedur_Is_Akislari/03_Hizmet_ve_Sistem_Sonlandirma_Is_Akisi.md;DUF-001, KAN-020, KAN-024
+YVB-PRC-001;Prosedür;Dokümante edilmiş bilginin kontrolü;BGYS;YVB-POL-001;7.5;BGYS Yöneticisi;Komite Başkanı;1.1;Yayında;Yıllık;04_Destek/04_Dokumante_Edilmis_Bilgi_Proseduru.md;Değişiklik geçmişi
+YVB-PRC-003;Prosedür;Olay müdahale prosedürü;BGYS;YVB-POL-001;"8.1; A.5.24-A.5.28, A.6.8";BGYS Yöneticisi;Komite Başkanı;1.1;Yayında;Yıllık;05_Isletim/03_Olay_Mudahale_Proseduru.md;OLY-001…006, KAN-007, KAN-008

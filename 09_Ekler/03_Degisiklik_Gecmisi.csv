@@ -1,0 +1,9 @@
+﻿Kayit_ID;Dokuman_ID;Eski_Surum;Yeni_Surum;Tarih;Degisiklik_Ozeti;Talep_Eden;Hazirlayan;Onaylayan;Yayin_Kaniti
+DGS-001;YVB-DOC-001, YVB-DOC-002, YVB-DOC-003, YVB-DOC-004, YVB-POL-001, YVB-MET-001, YVB-PRC-001;0.1;1.0;12.10.2026;Kuruluş belgelerinin ilk yayını;Komite (KOM-2026-01);Z. Arslan;S. Demir / M. Kaya;EBYS duyurusu ILT-001
+DGS-002;REG-001 Risk kaydı, REG-002 SoA, RIP;0.1;1.0;20.11.2026;İlk risk değerlendirmesi (RDG-001);Komite;Z. Arslan;S. Demir;RDG-001
+DGS-003;YVB-PRC-001;1.0;1.1;25.11.2026;BUL-002: doküman envanteri ile EBYS sürüm karşılaştırması;İç tetkik;Z. Arslan;S. Demir;EBYS
+DGS-004;YVB-POL-002;1.0;1.1;03.12.2026;DUF-002: personel hareket iş akışı ve aylık mutabakat;DUF-002;E. Aksoy;S. Demir;EBYS
+DGS-005;YVB-PRC-002;1.0;1.1;07.12.2026;İzole yedekleme ağı ve çeyreklik erişim testi;RIP-002;B. Çelik;E. Aksoy;EBYS
+DGS-006;Risk kaydı, SoA, varlık envanteri, kapsam;1.0;1.1;10.12.2026;"RSK-018 eklendi; SoA A.5.23 Hayır -> Evet/Planlı; envantere kritiklik sütunu ve 3 yazılım varlığı; kapsamda planlı değişiklik notu (RDG-004, YGG-003)";YGG-003;Z. Arslan;M. Kaya;YGG tutanağı
+DGS-007;YVB-WFL-001;—;1.0;14.12.2026;Hizmet ve Sistem Sonlandırma İş Akışı (DUF-001);DUF-001;B. Çelik;E. Aksoy;EBYS
+DGS-008;YVB-PRC-003, YVB-PLN-001, YVB-PLN-003, YVB-PLN-004;1.0;1.1;15.12.2026;IYL-002, OLY-001 dersleri, YGG kararları ve uygulama sonuçları işlendi;BGYS Yöneticisi;Z. Arslan / E. Aksoy;S. Demir;EBYS

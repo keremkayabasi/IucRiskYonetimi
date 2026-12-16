@@ -1,0 +1,102 @@
+﻿Dokuman_ID;Ad;Dosya;Tur;Sahip;Gozden_Gecirme;Surum;Durum;ISO_Maddesi;Aciklama
+REG-DOC-000;Doküman envanteri;00_Dokuman_Envanteri.csv;Kayıt;BGYS Yöneticisi;Aylık;1.0;Yayında;7.5;
+DOC-000;Depo tanıtımı ve izlenebilirlik rehberi;00_OKU_BENI.md;Belge;Öğrenci (proje sorumlusu);Teslimde;1.0;Yayında;—;
+DOC-SUN;Proje sunumu (19 slayt, konuşmacı notlu);Yesilvadi_BGYS_Sunum.pptx;Sunum;Kerem KAYABAŞI;Teslimde;1.2;Yayında;—;"20-25 dk savunma; 1.2: 18 riskin tamamı iki slayt olarak eklendi"
+DOC-SUN-PDF;Proje sunumu PDF kopyası;Yesilvadi_BGYS_Sunum.pdf;Sunum;Kerem KAYABAŞI;Teslimde;1.2;Yayında;—;Her cihazda aynı görünen salt okunur kopya
+YVB-DOC-001;Kuruluş profili;01_Kurulus_Baglami/01_Kurulus_Profili.md;Belge;BGYS Yöneticisi;Yıllık;1.0;Yayında;4.1;
+YVB-DOC-003;İç ve dış hususlar (iklim dahil);01_Kurulus_Baglami/02_Ic_Dis_Hususlar.md;Belge;BGYS Yöneticisi;Yıllık;1.0;Yayında;4.1, Amd 1:2024;
+YVB-REG-003;İlgili taraflar ve gereksinimler;01_Kurulus_Baglami/03_Ilgili_Taraflar_ve_Gereksinimler.csv;Kayıt;BGYS Yöneticisi;Yıllık;1.1;Yayında;4.2;
+YVB-DOC-002;BGYS kapsamı;01_Kurulus_Baglami/04_BGYS_Kapsami.md;Belge;BGYS Yöneticisi;Değişiklikte;1.0 (planlı değişiklik notu);Yayında;4.3;
+YVB-DOC-004;BGYS süreçleri ve etkileşimleri;01_Kurulus_Baglami/05_Surecler_ve_Etkilesimler.md;Belge;BGYS Yöneticisi;Yıllık;1.0;Yayında;4.4;
+YVB-POL-001;Bilgi güvenliği politikası;02_Liderlik/01_Bilgi_Guvenligi_Politikasi.md;Politika;BGYS Yöneticisi (onay: Belediye Başkanı);Yıllık;1.0;Yayında;5.1, 5.2;
+YVB-REG-004;Roller ve sorumluluklar (RACI);02_Liderlik/02_Roller_Sorumluluklar_RACI.csv;Kayıt;BGYS Yöneticisi;Yıllık;1.0;Yayında;5.3;
+YVB-MET-001;Risk değerlendirme metodolojisi;03_Planlama/01_Risk_Degerlendirme_Metodolojisi.md;Metodoloji;BGYS Yöneticisi;Yıllık;1.0;Yayında;6.1.2;
+YVB-REG-005;Varlık envanteri;03_Planlama/02_Varlik_Envanteri.csv;Kayıt;BGYS Yöneticisi;Çeyreklik;1.1;Yayında;6.1.2, A.5.9;
+YVB-REG-001;Risk kaydı;03_Planlama/03_Risk_Kaydi.csv;Kayıt;BGYS Yöneticisi;Aylık ve tetikleyicide;1.1;Yayında;6.1.2, 8.2;
+YVB-REG-006;Risk işleme planı;03_Planlama/04_Risk_Isleme_Plani.csv;Kayıt;BGYS Yöneticisi;Aylık;1.1;Yayında;6.1.3, 8.3;
+YVB-REG-002;Uygulanabilirlik Bildirgesi (SoA);03_Planlama/05_Uygulanabilirlik_Bildirgesi.csv;Kayıt;BGYS Yöneticisi;Risk değişikliğinde;1.1;Yayında;6.1.3;
+YVB-REG-007;Bilgi güvenliği hedefleri;03_Planlama/06_BGYS_Hedefleri.csv;Kayıt;BGYS Yöneticisi;Çeyreklik;1.0;Yayında;6.2;
+YVB-PLN-001;BGYS değişiklik planı (DGS-PLN-001);03_Planlama/07_Degisiklik_Plani.md;Plan;BGYS Yöneticisi;Değişiklik kapanışında;1.1;Yayında;6.3;
+YVB-PLN-002;Kaynak, yetkinlik ve farkındalık planı;04_Destek/01_Kaynak_Yetkinlik_Farkindalik.md;Plan;BGYS Yöneticisi;Yıllık;1.1;Yayında;7.1, 7.2, 7.3;
+YVB-REG-008;Eğitim kaydı;04_Destek/02_Egitim_Kaydi.csv;Kayıt;İK ve Eğitim Müdürü;Eğitim sonrası;1.0;Yayında;7.2, 7.3;
+YVB-REG-009;İletişim planı;04_Destek/03_Iletisim_Plani.csv;Kayıt;BGYS Yöneticisi;Yıllık;1.0;Yayında;7.4;
+YVB-PRC-001;Dokümante edilmiş bilginin kontrolü prosedürü;04_Destek/04_Dokumante_Edilmis_Bilgi_Proseduru.md;Prosedür;BGYS Yöneticisi;Yıllık;1.1;Yayında;7.5;
+YVB-PLN-003;Operasyonel planlama ve kontrol;05_Isletim/01_Operasyonel_Planlama_ve_Kontrol.md;Plan;Bilgi İşlem Müdürü;Yıllık;1.1;Yayında;8.1;
+YVB-REG-010;Risk değerlendirme gözden geçirme kaydı;05_Isletim/02_Risk_Degerlendirme_Gozden_Gecirme_Kaydi.csv;Kayıt;BGYS Yöneticisi;Tetikleyicide;1.0;Yayında;8.2;
+YVB-PRC-003;Olay müdahale prosedürü;05_Isletim/03_Olay_Mudahale_Proseduru.md;Prosedür;BGYS Yöneticisi;Yıllık;1.1;Yayında;8.1, A.5.24-A.5.28;
+YVB-REG-011;Olay kaydı;05_Isletim/04_Olay_Kaydi.csv;Kayıt;BGYS Yöneticisi;Sürekli;1.0;Yayında;A.5.25-A.5.27;
+YVB-PLN-004;Bilgi güvenliği sürekliliği ve felaket kurtarma planı;05_Isletim/05_Is_Surekliligi_ve_Felaket_Kurtarma.md;Plan;Bilgi İşlem Müdürü;Yıllık;1.1;Yayında;8.1, A.5.29, A.5.30;
+YVB-REG-012;Tedarikçi değerlendirme kaydı;05_Isletim/06_Tedarikci_Degerlendirme.csv;Kayıt;Bilgi İşlem Müdürü;Yıllık;1.0;Yayında;8.1, A.5.19-A.5.22;
+YVB-REG-013;İzleme ve ölçme planı (KPI);06_Performans_Degerlendirme/01_Izleme_Olcme_Plani.csv;Kayıt;BGYS Yöneticisi;Aylık/çeyreklik;1.0;Yayında;9.1;
+YVB-REG-014;İç tetkik programı;06_Performans_Degerlendirme/02_Ic_Tetkik_Programi.csv;Kayıt;İç Denetçi;Yıllık;1.0;Yayında;9.2;
+YVB-AUD-001;İç tetkik planı ve raporu (RAP-001);06_Performans_Degerlendirme/03_Ic_Tetkik_Plani_ve_Raporu.md;Kayıt;İç Denetçi;Tetkik başına;1.0;Yayında;9.2;
+YVB-MGT-001;Yönetimin gözden geçirmesi tutanağı;06_Performans_Degerlendirme/04_Yonetimin_Gozden_Gecirmesi.md;Kayıt;BGYS Yöneticisi (onay: Belediye Başkanı);6 ayda bir;1.0;Yayında;9.3;
+YVB-REG-015;Uygunsuzluk ve düzeltici faaliyet kaydı;07_Iyilestirme/01_Uygunsuzluk_ve_Duzeltici_Faaliyet.csv;Kayıt;BGYS Yöneticisi;Sürekli;1.0;Yayında;10.2;
+YVB-REG-016;Sürekli iyileştirme kaydı;07_Iyilestirme/02_Surekli_Iyilestirme_Kaydi.csv;Kayıt;BGYS Yöneticisi;Sürekli;1.0;Yayında;10.1;
+TPL-EKA-000;Ek A kontrol uygulama ve kanıt rehberi (ders paketi);08_EkA_Kontrol_Kanitlari/00_Kontrol_Uygulama_Rehberi.md;Rehber;BGYS Yöneticisi;—;Paket;Paketle aynen korundu;Ek A;
+YVB-REG-017;Kanıt indeksi;08_EkA_Kontrol_Kanitlari/01_Kanit_Indeksi.csv;Kayıt;BGYS Yöneticisi;Sürekli;1.0;Yayında;Ek A, 7.5;
+A.5.15;Kontrol test formu A.5.15;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.15_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.5.15;Kontrol uygulama açıklaması A.5.15;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.15_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.5.18;Kontrol test formu A.5.18;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.18_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.5.18;Kontrol uygulama açıklaması A.5.18;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.18_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.5.19;Kontrol test formu A.5.19;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.19_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.5.19;Kontrol uygulama açıklaması A.5.19;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.19_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.5.24;Kontrol test formu A.5.24;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.24_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.5.24;Kontrol uygulama açıklaması A.5.24;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.24_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+KAN-001;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-001_rol_yetki_matrisi.csv;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-002;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-002_erisim_gozden_gecirme.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-003;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-003_personel_hareket_kayitlari.csv;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-004;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-004_hesap_mutabakat_aralik.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-005;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-005_tedarikci_guvenlik_eki_ozet.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-006;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-006_tedarikci_erisim_kayitlari.csv;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-008;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-008_masa_basi_tatbikat_raporu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+TPL-EKA-A5;Kontrol grubu klasör açıklaması (ders paketi);08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/README.md;Rehber;BGYS Yöneticisi;—;Paket;Paketle aynen korundu;Ek A;
+A.6.3;Kontrol test formu A.6.3;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/A.6.3_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.6.3;Kontrol uygulama açıklaması A.6.3;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/A.6.3_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.6.8;Kontrol test formu A.6.8;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/A.6.8_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.6.8;Kontrol uygulama açıklaması A.6.8;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/A.6.8_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+KAN-009;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/KAN-009_egitim_katilim_ozeti.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-010;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/KAN-010_oltalama_simulasyon_raporu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-011;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/KAN-011_bildirim_kanali_testi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+TPL-EKA-A6;Kontrol grubu klasör açıklaması (ders paketi);08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/README.md;Rehber;BGYS Yöneticisi;—;Paket;Paketle aynen korundu;Ek A;
+A.7.11;Kontrol test formu A.7.11;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/A.7.11_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.7.11;Kontrol uygulama açıklaması A.7.11;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/A.7.11_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.7.5;Kontrol test formu A.7.5;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/A.7.5_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.7.5;Kontrol uygulama açıklaması A.7.5;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/A.7.5_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+KAN-013;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/KAN-013_su_sensoru_test_tutanagi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-014;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/KAN-014_kabin_yukseltme_tutanagi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-015;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/KAN-015_sicaklik_alarm_ve_klima_testi.csv;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-016;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/KAN-016_ups_jenerator_test_tutanagi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+TPL-EKA-A7;Kontrol grubu klasör açıklaması (ders paketi);08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/README.md;Rehber;BGYS Yöneticisi;—;Paket;Paketle aynen korundu;Ek A;
+A.8.13;Kontrol test formu A.8.13;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.13_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.8.13;Kontrol uygulama açıklaması A.8.13;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.13_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.8.20;Kontrol test formu A.8.20;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.20_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.8.20;Kontrol uygulama açıklaması A.8.20;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.20_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.8.5;Kontrol test formu A.8.5;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.5_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.8.5;Kontrol uygulama açıklaması A.8.5;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.5_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.8.8;Kontrol test formu A.8.8;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.8_Test_Formu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+A.8.8;Kontrol uygulama açıklaması A.8.8;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.8_Uygulama_Aciklamasi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;
+KAN-017;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-017_mfa_yapilandirma_ozeti.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-018;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-018_mfa_kapsam_ve_uc_nokta_raporu.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-019;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-019_ic_ag_tarama_ozeti.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-020;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-020_sunucu_kapatma_ve_imha_tutanagi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-021;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-021_yedekleme_yapilandirma_ve_erisim_testi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-022;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-022_geri_yukleme_test_kayitlari.csv;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-023;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-023_fw_kural_ve_dis_tarama_ozeti.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+KAN-024;Sentetik kanıt;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-024_fw_kural_degisiklik_kaydi.md;Kayıt;Kontrol sahibi;Test başına;1.0;Yayında;Ek A, 9.1;Ayrıntı: 01_Kanit_Indeksi.csv
+TPL-EKA-A8;Kontrol grubu klasör açıklaması (ders paketi);08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/README.md;Rehber;BGYS Yöneticisi;—;Paket;Paketle aynen korundu;Ek A;
+YVB-DOC-005;Terimler ve kısaltmalar;09_Ekler/01_Terimler_ve_Kisaltmalar.md;Belge;BGYS Yöneticisi;Yıllık;1.0;Yayında;—;
+YVB-TTN-001;Bilgi Güvenliği Komitesi toplantı tutanağı (KAN-026);09_Ekler/02_Toplanti_Tutanagi.md;Kayıt;BGYS Yöneticisi;—;1.0;Yayında;5.1, 5.3;
+YVB-REG-018;Değişiklik geçmişi;09_Ekler/03_Degisiklik_Gecmisi.csv;Kayıt;BGYS Yöneticisi;Sürekli;1.0;Yayında;7.5.3;
+DOC-KAY;Kaynakça ve araç kullanımı;09_Ekler/04_Kaynakca.md;Belge;Öğrenci;Teslimde;1.1;Yayında;—;Mevzuat künyeleri ve yapay zekâ kullanım beyanı eklendi
+DOC-TKL;Teslim kontrol listesi;09_Ekler/05_Teslim_Kontrol_Listesi.md;Kontrol listesi;Öğrenci;Teslimde;1.0;Yayında;—;
+TPL-PPI-000;Politika, prosedür ve iş akışı klasör rehberi (ders paketi);10_Politika_Prosedur_Is_Akislari/00_OKU_BENI.md;Rehber;BGYS Yöneticisi;—;Paket;Paketle aynen korundu;7.5;
+YVB-POL-002;Erişim kontrolü politikası;10_Politika_Prosedur_Is_Akislari/01_Erisim_Kontrolu_Politikasi.md;Politika;Bilgi İşlem Müdürü;Yıllık;1.1;Yayında;5.2, A.5.15-A.5.18;
+YVB-PRC-002;Yedekleme ve geri yükleme prosedürü;10_Politika_Prosedur_Is_Akislari/02_Yedekleme_ve_Geri_Yukleme_Proseduru.md;Prosedür;Sistem ve Ağ Yöneticisi;Yıllık;1.1;Yayında;A.8.13, A.8.22;
+YVB-WFL-001;Hizmet ve sistem sonlandırma iş akışı;10_Politika_Prosedur_Is_Akislari/03_Hizmet_ve_Sistem_Sonlandirma_Is_Akisi.md;İş akışı;Sistem ve Ağ Yöneticisi;Değişiklikte;1.0;Yayında;8.1, A.5.9, A.8.20;
+REG-DOC-001;Politika, prosedür ve iş akışı envanteri;10_Politika_Prosedur_Is_Akislari/04_Dokuman_Envanteri.csv;Kayıt;BGYS Yöneticisi;Aylık;1.0;Yayında;7.5;
+REG-DOC-002;Onay matrisi;10_Politika_Prosedur_Is_Akislari/05_Onay_Matrisi.csv;Kayıt;BGYS Yöneticisi;Yıllık;1.0;Yayında;7.5;
+TPL-POL;Politika şablonu;10_Politika_Prosedur_Is_Akislari/01_Politika_Sablonu.md;Şablon;—;—;Paket;Kaldırıldı;7.5;"Şablonun yapısı kullanılarak YVB-POL-002, YVB-PRC-002 ve YVB-WFL-001 hazırlandı; boş yer tutuculu şablon dosyaları teslimden çıkarıldı"
+TPL-PRO;Prosedür şablonu;10_Politika_Prosedur_Is_Akislari/02_Prosedur_Sablonu.md;Şablon;—;—;Paket;Kaldırıldı;7.5;"Şablonun yapısı kullanılarak YVB-POL-002, YVB-PRC-002 ve YVB-WFL-001 hazırlandı; boş yer tutuculu şablon dosyaları teslimden çıkarıldı"
+TPL-İŞ ;İş akışı şablonu;10_Politika_Prosedur_Is_Akislari/03_Is_Akisi_Sablonu.md;Şablon;—;—;Paket;Kaldırıldı;7.5;"Şablonun yapısı kullanılarak YVB-POL-002, YVB-PRC-002 ve YVB-WFL-001 hazırlandı; boş yer tutuculu şablon dosyaları teslimden çıkarıldı"
+TPL-KTF-000;Kontrol test formu şablonu;08_EkA_Kontrol_Kanitlari/02_Kontrol_Test_Formu.md;Şablon;—;—;Paket;Kaldırıldı;Ek A, 9.1;"Şablon yapısı korunarak 12 doldurulmuş test formu A5-A8 klasörlerine yazıldı; boş şablon teslimden çıkarıldı"

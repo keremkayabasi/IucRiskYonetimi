@@ -1,0 +1,25 @@
+﻿Faaliyet;Ust_Yonetim_Baskan;BG_Komitesi_Baskan_Yrd;BGYS_Yoneticisi;Risk_Sahibi;Varlik_Sahibi;BT_Bilgi_Islem;IK;KVKK_Irtibat_Hukuk;Destek_Hizmetleri;Ic_Tetkikci;Aciklama
+BGYS kapsam onayı;A;R;R;C;C;C;I;C;I;I;R=Yapar, A=Hesap verir (her satırda tek), C=Danışılır, I=Bilgilendirilir. Kapsamı Başkan onaylar, BGYS Yöneticisi hazırlar, Komite gözden geçirir
+Bilgi güvenliği politikası onayı ve duyurusu;A;R;R;I;I;C;C;C;I;I;Duyuru EBYS üzerinden yapılır (ILT-001)
+Risk değerlendirme metodolojisinin onayı;I;A;R;C;I;C;I;C;I;I;Ölçekler ve kabul eşikleri Komitede kararlaştırılır
+Risk değerlendirmesi (tanımlama ve analiz);I;I;A;R;R;C;C;C;C;I;BGYS Yöneticisi kolaylaştırır, risk sahipleri puanlar
+Risk işleme planı onayı;I;A;R;R;C;C;I;C;C;I;Eylemlerin kaynak gerektirenleri YGG'ye taşınır
+Düşük ve orta risklerin kabulü;I;I;C;A;C;I;I;I;I;I;Metodoloji: 1-9 puan risk sahibi kabul eder
+Yüksek risklerin kabulü;I;A;R;R;C;I;I;I;I;I;Metodoloji: 10-16 puan Komite Başkanı kabul eder
+Kritik risklerin kabulü;A;R;R;R;C;I;I;I;I;I;Metodoloji: 17-25 puan yalnızca Belediye Başkanı, en fazla 6 ay süreyle
+Uygulanabilirlik Bildirgesi (SoA) hazırlama ve onay;I;A;R;C;I;C;I;C;C;I;Kontrol sahipleri SoA satırlarına girdi verir
+Varlık envanterinin güncel tutulması;I;I;A;I;R;R;I;I;C;I;Varlık sahipleri yılda bir kez onaylar
+Kullanıcı hesabı açma, değiştirme ve kapatma;I;I;C;I;C;R;A;I;I;I;IK bildirimi tetikler, BT uygular, İK hesap verir (ayrılış bildirimi zamanında)
+Ayrıcalıklı hesap gözden geçirmesi;I;I;A;C;C;R;I;I;I;I;Çeyreklik, KPI-01
+Yedekleme ve geri yükleme testleri;I;I;A;I;C;R;I;I;I;I;Aylık geri yükleme testi, KPI-02
+Sistem odası fiziksel güvenliği ve iklimlendirme;I;I;C;I;C;R;I;I;A;I;Sistem odası içi BT, bina altyapısı Destek Hizmetleri
+Tedarikçi seçimi ve yıllık değerlendirme;I;A;C;C;C;R;I;C;I;I;Sözleşme güvenlik şartları Hukuk ile birlikte
+Bilgi güvenliği olayına müdahale;I;I;A;C;C;R;I;C;C;I;BGYS Yöneticisi Kurumsal SOME sorumlusudur
+Kişisel veri ihlalinin KVKK'ya bildirimi;I;A;C;I;I;C;I;R;I;I;72 saat içinde, karar Komite Başkanı
+Siber olayın Siber Güvenlik Başkanlığı/USOM'a bildirimi;I;A;R;I;I;C;I;C;I;I;Kurumsal SOME aracılığıyla
+Farkındalık eğitimi ve oltalama simülasyonu;I;I;C;I;I;C;A;I;I;I;IK planlar ve kayıt tutar, BT içerik ve simülasyonu sağlar (R satırı BT ile paylaşılır)
+İzleme, ölçme ve KPI raporlama;I;I;A;C;C;R;C;I;I;I;Çeyreklik rapor Komiteye sunulur
+İç tetkik;I;C;C;I;I;C;I;I;I;R/A;Tetkikçi İç Denetim Birimi'ndendir, BGYS işletiminde görev almaz, Başkana raporlar
+Yönetimin gözden geçirmesi;R/A;R;R;C;I;C;C;C;C;C;Yılda en az bir kez, kaynak ve değişiklik kararları
+Uygunsuzluk ve düzeltici faaliyet takibi;I;I;A;C;C;R;C;I;C;I;Etkinlik kontrolünü bulguyu açan taraf doğrular
+Doküman kontrolü (onay, yayın, sürüm);I;I;A;I;I;C;I;I;I;I;Envanter: 00_Dokuman_Envanteri.csv
