@@ -1,0 +1,4 @@
+﻿Test_No;Tarih;Tur;Kapsam;Hedef_Ortam;Sure;RTO_Hedefi;Dogrulama;Sonuc
+GYT-2026-11;24.11.2026;Aylık örneklem (veri tabanı);BBYS veri tabanı 23.11.2026 gece yedeği;Test ortamı;2 sa 10 dk;4 sa;Kayıt sayıları ve son 10 tahsilat üretimle eşleşti (H. Şahin);Başarılı
+GYT-2026-12;12.12.2026;Aylık örneklem (dosya);Dosya sunucusundan rastgele 20 dosya (5 birim);Ayrı klasör;25 dk;4 sa;20/20 dosya açıldı, özet değerleri eşleşti;Başarılı
+GYT-2027-03;Mart 2027;Çeyreklik tam sistem;BBYS uygulama sanal makinesi;Yalıtılmış test ağı;-;4 sa;-;Planlı
